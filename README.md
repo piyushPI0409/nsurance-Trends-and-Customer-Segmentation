@@ -1,1 +1,1 @@
-# nsurance-Trends-and-Customer-Segmentation
+# Insurance-Trends-and-Customer-Segmentation
